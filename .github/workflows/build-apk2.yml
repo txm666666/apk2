@@ -51,7 +51,7 @@ jobs:
         run: |
           set -e
           mkdir -p source
-          unzip -q project.zip -d source
+          unzip -q .github/workflows/project.zip -d source
 
           PROJECT_DIR="$(find source -name settings.gradle.kts -print -quit | xargs dirname)"
 
